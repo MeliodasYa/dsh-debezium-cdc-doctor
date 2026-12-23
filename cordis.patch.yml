@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-debezium-cdc-doctor
+      name: "dsh-debezium-cdc-doctor"
